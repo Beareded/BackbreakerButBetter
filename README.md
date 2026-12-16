@@ -36,9 +36,13 @@ Settings
 Add or edit these in settings.ini. They apply within about a second, even mid-game.
 
 Setting	Default	Meaning
+
 qb_camera_pullback	7	Metres the QB camera is pulled back (0–40)
+
 qb_camera_raise	2	Metres the QB camera is raised (0–40)
+
 wr_contact_drop_human	20	% of the normal ball-loss chance for human receivers (100 = original, 0 = never)
+
 wr_contact_drop_cpu	20	Same for CPU receivers
 
 Important: the settings.ini in the main game folder and the one inside each franchise profile (user\FranchiseProfiles\<profile>) are different files. Each profile uses its own. If you change a setting in one, change it in the other too.
